@@ -1,0 +1,83 @@
+[
+  [
+    "solar",
+    "Solar cold storage",
+    "Kenya",
+    "Energy",
+    94,
+    "Small farms need affordable ways to keep produce fresh on the journey to market.",
+    "Interview produce cooperatives about spoilage costs and willingness to rent shared solar chillers."
+  ],
+  [
+    "pay",
+    "Cross-border payments",
+    "Nigeria",
+    "Fintech",
+    91,
+    "Small exporters face long settlement times and high fees on regional transactions.",
+    "Compare settlement times and fees for the Lagos to Accra trade corridor."
+  ],
+  [
+    "health",
+    "Rural telemedicine",
+    "India",
+    "Healthcare",
+    89,
+    "Remote communities lack reliable access to specialists and follow-up care.",
+    "Ask rural clinics about referral wait times and low-bandwidth consultation needs."
+  ],
+  [
+    "truck",
+    "Last-mile delivery",
+    "Indonesia",
+    "Logistics",
+    87,
+    "Independent retailers need predictable delivery across island communities.",
+    "Map delivery costs and failed deliveries for local retailers."
+  ],
+  [
+    "plant",
+    "Smart irrigation",
+    "Morocco",
+    "Agriculture",
+    85,
+    "Water constraints create demand for affordable soil monitoring and precision irrigation.",
+    "Estimate the payback period for shared sensor kits on small farms."
+  ],
+  [
+    "school",
+    "Mobile skills training",
+    "Brazil",
+    "Education",
+    82,
+    "Hourly workers need flexible training that fits around changing shift schedules.",
+    "Test mobile course completion with a local employer."
+  ],
+  [
+    "j1",
+    "Market research analyst",
+    "Kenya",
+    "Research",
+    92,
+    "Nairobi · Hybrid · Full-time. Analyze regional demand for renewable energy.",
+    "Prepare a sample market sizing study and highlight experience with public datasets."
+  ],
+  [
+    "j2",
+    "Rust backend engineer",
+    "Brazil",
+    "Engineering",
+    90,
+    "Remote · Full-time. Build cloud services for a payments platform.",
+    "Highlight Rust, PostgreSQL and distributed systems projects."
+  ],
+  [
+    "j3",
+    "Product manager",
+    "India",
+    "Healthcare",
+    84,
+    "Bengaluru · Hybrid · Full-time. Lead digital health pilots with local clinics.",
+    "Prepare an example of launching a product with healthcare partners."
+  ]
+]
